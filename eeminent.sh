@@ -5,9 +5,9 @@
 # or non-Ubuntu distributions. It handles downloading, configuring, and building everything
 # necessary to enjoy the latest version of this unique environment.
 # Once installed, you can update your Enlightenment desktop at any time, so there's no need
-# to wait for new DEB packages to be released. The compiled programs are better suited to
-# your hardware, and you can collaborate with developers by reporting bugs, submitting
-# patches, or improving translations.
+# to wait for new DEB packages to be released. Locally compiled programs are better suited
+# to your hardware. Working directly with the sources also enables collaboration with
+# developers through bug reporting, patch submission, and translation improvement.
 
 # Tip: Set your terminal's scrollback to unlimited so you can always view previous output.
 
